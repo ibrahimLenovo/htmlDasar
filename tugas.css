@@ -1,0 +1,27 @@
+h1{
+    background-color: red;
+    width: fit-content;
+}
+
+h2{
+    background-color: brown;
+    width: fit-content;
+}
+
+h3{
+    background-color: brown;
+    width: fit-content;
+}  
+
+body{
+    margin: 1cm 2cm;
+}
+
+p{
+    text-align: justify;
+}
+
+.login{
+    background-color: white;
+ 
+}
